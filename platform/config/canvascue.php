@@ -73,4 +73,8 @@ return [
         'enabled' => (bool) env('CANVASCUE_PRODUCT_ANALYTICS_ENABLED', false),
         'retention_days' => (int) env('CANVASCUE_PRODUCT_ANALYTICS_RETENTION_DAYS', 30),
     ],
+
+    'testing' => [
+        'run_realtime_e2e' => env('CANVASCUE_RUN_REALTIME_E2E') === '1',
+    ],
 ];

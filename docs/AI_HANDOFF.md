@@ -1,10 +1,18 @@
 # CanvasCue AI Handoff
 
-**Last updated:** 2026-12-02 Asia/Kolkata
+**Last updated:** 2026-12-25 Asia/Kolkata
 **Repository:** `<repo-root>`
-**Branch:** `main` at `7eee4f5`. PRs chetan3460/CanvasCue#1–#7 are merged; no open PRs. Untracked local leftovers: `.claude/launch.json` (local preview settings), `platform/Oops.rej`, `platform/add_reminders_logic.patch`.
+**Branch:** `chore/tech-stack-upgrades` (PR #13 targeting `main`, rebased onto `27206b9`). PRs chetan3460/CanvasCue#1–#7 are merged. Untracked local leftover kept intentionally: `.claude/launch.json` (local preview settings).
 
 ## Outcome
+
+**2026-12-25: Tech stack upgrades (static analysis, frontend unit tests, renderer modernization, Horizon/Pulse, Docker configs).**
+- **Frontend cleanup:** Removed `@headlessui/react` from `platform/` and replaced its three starter-kit `<Transition>` usages (`settings/{account,profile,password}.tsx`) with Tailwind transitions (enforcing Radix-only UI primitives).
+- **Renderer modernization (`services/renderer/`):** Replaced `ts-node` with `tsx` (`tsx watch src/index.ts`), upgraded TypeScript to `^5.7.2` and Playwright to `^1.50.0` (installed Chromium and verified 46/46 tests pass).
+- **PHP static analysis (`platform/`):** Installed `larastan/larastan` (`^3.16`), added `phpstan.neon` (level 5) + `phpstan-baseline.neon` (363 legacy entries) + `composer analyse`, and wired Larastan into `.github/workflows/ci.yml`. Fixed two real issues surfaced by Larastan: `Comment::attachments()` PHPDoc (`CommentMention` → `CommentAttachment`) and `AppServiceProvider` reading `env('CANVASCUE_RUN_REALTIME_E2E')` directly instead of `config('canvascue.testing.run_realtime_e2e')`.
+- **Frontend unit tests (`platform/`):** Installed `vitest@^3.2.0`, `@testing-library/react`, `@testing-library/jest-dom@^6.6.3`, and `jsdom`; added `vitest.config.ts`, `resources/js/test/setup.ts`, `npm run test:unit`, 9 unit tests (`avatar`, `canvas-type`, `utils`), and wired `npm run test:unit` into `.github/workflows/ci.yml`. Production `npm audit --omit=dev` is 0 (note: dev-only `vitest@3` reports upstream advisories until Vite 7 / Vitest 5 upgrade).
+- **Operations & containerization:** Installed `laravel/horizon` (`^5.52`) and `laravel/pulse` (`^1.12`), published configs and Pulse migrations, locked down `viewHorizon` and `viewPulse` gates strictly to `config('canvascue.ops.alert_email')` (denied when unset), added `OpsDashboardsAuthorizationTest`, and documented `PULSE_ENABLED=false` in `.env.example`. Added locked-down `services/renderer/Dockerfile` (non-root `pwuser`, read-only rootfs compatible) and wired it as an optional `renderer` profile in `docker-compose.yml`.
+- **Checks:** Pest 709 passed (4,908 assertions); Pint passed; Larastan 0 errors; Prettier, ESLint, `tsc --noEmit`, Vite build passed; platform Vitest 9/9; renderer `tsc` + Vitest 46/46; production `npm audit --omit=dev` 0. (Docker is not installed locally, so `docker-compose.yml` and `Dockerfile` were not executed locally.)
 
 **2026-12-02: Phase 9 operations, internal security review and fixes** (chetan3460/CanvasCue#7, merged as `7eee4f5`; CI's first run failed only on CI setup: an empty Sentry DSN and no browser for the renderer egress test, both fixed). User decisions: hosting not decided yet; Sentry; nightly backups kept 30 days; deleted data purged after 30 days; alerts by email to one owner; legal texts drafted for a lawyer; internal security review (no load tests or incident plan yet).
 - Operations: Sentry (off until `SENTRY_LARAVEL_DSN`, personal data stripped by `App\Support\SentryScrubber`); `canvascue:health-alert` emails `OPS_ALERT_EMAIL` when `/health` changes; `canvascue:backup` nightly 02:30 and before each deploy (deploy.yml), off-site copy, 30-day retention; `canvascue:purge-deleted` 03:00 (workspaces, projects, canvases deleted 30+ days ago; deleted comments lose text and attachments; files go in prune-storage). Docs: `docs/BACKUP_AND_RESTORE.md`, `docs/DEPLOYMENT_PRODUCTION.md` (provider-neutral, launch checklist).
