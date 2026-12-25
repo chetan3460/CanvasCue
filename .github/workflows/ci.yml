@@ -85,6 +85,9 @@ jobs:
       - name: PHP formatting
         run: ./vendor/bin/pint --test
 
+      - name: PHP static analysis
+        run: ./vendor/bin/phpstan analyse --memory-limit=1G --no-progress
+
       - name: Frontend formatting
         run: npm run format:check
 
@@ -93,6 +96,9 @@ jobs:
 
       - name: TypeScript check
         run: npx tsc --noEmit
+
+      - name: Frontend unit tests
+        run: npm run test:unit
 
       - name: Backend tests
         env:

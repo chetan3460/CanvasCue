@@ -1,5 +1,4 @@
 import { type SharedData } from '@/types';
-import { Transition } from '@headlessui/react';
 import { Head, Link, router, useForm, usePage } from '@inertiajs/react';
 import { FormEventHandler, useRef, useState } from 'react';
 
@@ -228,15 +227,11 @@ export default function Profile({
 
                         {/* Sticky Save changes button */}
                         <div className="fixed right-0 bottom-0 left-0 z-40 flex items-center justify-end gap-4 border-t border-gray-200 bg-white/80 px-6 py-4 shadow-sm backdrop-blur-md">
-                            <Transition
-                                show={recentlySuccessful}
-                                enter="transition ease-in-out"
-                                enterFrom="opacity-0"
-                                leave="transition ease-in-out"
-                                leaveTo="opacity-0"
-                            >
-                                <p className="text-sm text-neutral-600">Saved</p>
-                            </Transition>
+                            {recentlySuccessful && (
+                                <p role="status" className="text-sm text-neutral-600 transition-opacity duration-200">
+                                    Saved
+                                </p>
+                            )}
                             <Button
                                 type="submit"
                                 disabled={processing || !isDirty}

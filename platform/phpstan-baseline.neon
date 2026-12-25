@@ -1,0 +1,1801 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$mime_type\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Agents/AgentThreadPayload.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$original_name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Agents/AgentThreadPayload.php
+
+		-
+			message: '#^Parameter \#1 \$array \(array\{\}\|string\) to function array_values is empty, call has no effect\.$#'
+			identifier: arrayValues.empty
+			count: 1
+			path: app/Domain/Agents/AgentThreadPayload.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Comment\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Domain/Agents/AgentThreadPayload.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\CommentAttachment\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Domain/Agents/AgentThreadPayload.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 2
+			path: app/Domain/Agents/AgentThreadPayload.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$display_name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildNextSteps.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildNextSteps.php
+
+		-
+			message: '#^Cannot access property \$value on string\.$#'
+			identifier: property.nonObject
+			count: 2
+			path: app/Domain/Canvases/Actions/BuildNextSteps.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 3
+			path: app/Domain/Canvases/Actions/BuildNextSteps.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Activity\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildNextSteps.php
+
+		-
+			message: '#^Using nullsafe method call on non\-nullable type string\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildNextSteps.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>display_name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 3
+			path: app/Domain/Canvases/Actions/BuildNextSteps.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 2
+			path: app/Domain/Canvases/Actions/BuildNextSteps.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$display_name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$mentionedUser\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$mime_type\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$original_name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$size_bytes\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Call to function is_string\(\) with \*NEVER\* will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Cannot access property \$value on string\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Offset ''final_url'' on string\|null on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Parameter \#1 \$array \(array\{\}\) to function array_values is empty, call has no effect\.$#'
+			identifier: arrayValues.empty
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\CanvasReviewDecision\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\CommentAttachment\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Strict comparison using \!\=\= between \*NEVER\* and '''' will always evaluate to true\.$#'
+			identifier: notIdentical.alwaysTrue
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>display_name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 4
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 4
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>status" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Domain/Canvases/Actions/BuildReviewSurfaceState.php
+
+		-
+			message: '#^Match expression does not handle remaining value\: string$#'
+			identifier: match.unhandled
+			count: 2
+			path: app/Domain/Canvases/Actions/BulkUpdateCanvases.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>id" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Domain/Canvases/Actions/CreateCanvasVersion.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$public_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Canvases/Actions/DeleteCanvasReminder.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$workspace_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Canvases/Actions/DeleteCanvasReminder.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Canvases/Actions/ManageCanvasImages.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Model\:\:images\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: app/Domain/Canvases/Actions/ManageCanvasImages.php
+
+		-
+			message: '#^Parameter \#2 \$version of method App\\Domain\\Canvases\\Actions\\ManageCanvasImages\:\:syncCanvasFirstImage\(\) expects App\\Models\\CanvasVersion, Illuminate\\Database\\Eloquent\\Model\|null given\.$#'
+			identifier: argument.type
+			count: 2
+			path: app/Domain/Canvases/Actions/ManageCanvasImages.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>id" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Domain/Canvases/Actions/ManageCanvasImages.php
+
+		-
+			message: '#^Cannot call method lt\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Domain/Canvases/Actions/RecordCanvasView.php
+
+		-
+			message: '#^Strict comparison using \!\=\= between string and null will always evaluate to true\.$#'
+			identifier: notIdentical.alwaysTrue
+			count: 1
+			path: app/Domain/Canvases/Actions/RevokeCanvasInvitation.php
+
+		-
+			message: '#^Cannot call method equalTo\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Domain/Canvases/Actions/UpdateCanvasAccessSettings.php
+
+		-
+			message: '#^Cannot call method toIso8601String\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Domain/Canvases/Actions/UpdateCanvasAccessSettings.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$disk\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Domain/Canvases/Services/CanvasAssetResponse.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Canvases/Services/CanvasAssetResponse.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$metadata\.$#'
+			identifier: property.notFound
+			count: 4
+			path: app/Domain/Canvases/Services/CanvasAssetResponse.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$mime_type\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Domain/Canvases/Services/CanvasAssetResponse.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$original_name\.$#'
+			identifier: property.notFound
+			count: 3
+			path: app/Domain/Canvases/Services/CanvasAssetResponse.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$path\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Domain/Canvases/Services/CanvasAssetResponse.php
+
+		-
+			message: '#^Parameter \#1 \$asset of method App\\Domain\\Canvases\\Email\\EmailRenderer\:\:render\(\) expects App\\Models\\Asset, Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Domain/Canvases/Services/CanvasAssetResponse.php
+
+		-
+			message: '#^Parameter \#1 \$asset of method App\\Domain\\Canvases\\Services\\CanvasAssetResponse\:\:email\(\) expects App\\Models\\Asset, Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Domain/Canvases/Services/CanvasAssetResponse.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\CanvasImage\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Domain/Canvases/Services/CanvasAssetResponse.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>sourceAsset" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Domain/Canvases/Services/CanvasAssetResponse.php
+
+		-
+			message: '#^Cannot call method greaterThan\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Domain/Canvases/Services/GuestReminderLink.php
+
+		-
+			message: '#^Strict comparison using \!\=\= between string and null will always evaluate to true\.$#'
+			identifier: notIdentical.alwaysTrue
+			count: 1
+			path: app/Domain/Canvases/Services/GuestReminderLink.php
+
+		-
+			message: '#^Cannot call method isPast\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: app/Domain/Canvases/Services/GuestReviewAccess.php
+
+		-
+			message: '#^Call to function is_string\(\) with string will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 3
+			path: app/Domain/Canvases/Services/TargetHttpClient.php
+
+		-
+			message: '#^Offset 0 on non\-empty\-list\<string\> on left side of \?\? always exists and is not nullable\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Domain/Canvases/Sites/SiteBundleImporter.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$metadata\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Canvases/Sites/SiteFileServer.php
+
+		-
+			message: '#^Call to method Illuminate\\Support\\Collection\<int,\*NEVER\*\>\:\:isEmpty\(\) will always evaluate to true\.$#'
+			identifier: method.alreadyNarrowedType
+			count: 1
+			path: app/Domain/Comments/Actions/BuildThreadActivity.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Domain/Comments/Actions/BuildThreadActivity.php
+
+		-
+			message: '#^Method App\\Domain\\Comments\\Actions\\BuildThreadActivity\:\:describeTriage\(\) never returns null so it can be removed from the return type\.$#'
+			identifier: return.unusedType
+			count: 1
+			path: app/Domain/Comments/Actions/BuildThreadActivity.php
+
+		-
+			message: '#^Offset ''assignee_public_id'' on string\|null on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Domain/Comments/Actions/BuildThreadActivity.php
+
+		-
+			message: '#^Offset ''previous_status'' on array\{\}\|string on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Domain/Comments/Actions/BuildThreadActivity.php
+
+		-
+			message: '#^Offset ''status'' on array\{\}\|string on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Domain/Comments/Actions/BuildThreadActivity.php
+
+		-
+			message: '#^Offset ''visibility'' on array\{\}\|string on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Domain/Comments/Actions/BuildThreadActivity.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Activity\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Domain/Comments/Actions/BuildThreadActivity.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between null and ''team'' will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 1
+			path: app/Domain/Comments/Actions/BuildThreadActivity.php
+
+		-
+			message: '#^Using nullsafe method call on non\-nullable type string\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Domain/Comments/Actions/BuildThreadActivity.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>display_name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Domain/Comments/Actions/BuildThreadActivity.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Domain/Comments/Actions/BuildThreadActivity.php
+
+		-
+			message: '#^Match expression does not handle remaining value\: string$#'
+			identifier: match.unhandled
+			count: 1
+			path: app/Domain/Comments/Actions/BulkUpdateCommentThreads.php
+
+		-
+			message: '#^Offset 1 on array\{list\<string\>, list\<non\-falsy\-string\>\} on left side of \?\? always exists and is not nullable\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Domain/Comments/Actions/RecordCommentMentions.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$screenshotAsset\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Comments/Actions/StoreCommentScreenshot.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$disk\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Domain/Comments/Services/AttachmentResponse.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$mime_type\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Comments/Services/AttachmentResponse.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$original_name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Comments/Services/AttachmentResponse.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$path\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Domain/Comments/Services/AttachmentResponse.php
+
+		-
+			message: '#^Instanceof between DOMElement and DOMElement will always evaluate to true\.$#'
+			identifier: instanceof.alwaysTrue
+			count: 1
+			path: app/Domain/LinkScanner/ExtractPageLinks.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$canvas_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Notifications/Actions/NotifyCanvasReviewDecisionOwner.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$creator\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Notifications/Actions/NotifyCanvasReviewDecisionOwner.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Notifications/Actions/NotifyCanvasReviewDecisionOwner.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$workspace_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Notifications/Actions/NotifyCanvasReviewDecisionOwner.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Model\:\:userNotifications\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Domain/Notifications/Actions/NotifyCanvasReviewDecisionOwner.php
+
+		-
+			message: '#^Call to method Illuminate\\Support\\Collection\<int,\*NEVER\*\>\:\:isEmpty\(\) will always evaluate to true\.$#'
+			identifier: method.alreadyNarrowedType
+			count: 1
+			path: app/Domain/Notifications/Actions/NotifyCommentThreadParticipants.php
+
+		-
+			message: '#^Using nullsafe property access on non\-nullable type App\\Models\\Canvas\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Domain/Notifications/Actions/NotifyCommentThreadParticipants.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\User\:\:\$timezone\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Notifications/Services/ResolveEmailDeliveryPreference.php
+
+		-
+			message: '#^Cannot call method copy\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Domain/Notifications/Services/ResolveEmailDeliveryPreference.php
+
+		-
+			message: '#^Cannot call method lte\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Domain/Notifications/Services/ResolveEmailDeliveryPreference.php
+
+		-
+			message: '#^Match arm comparison between ''every_30_minutes'' and ''every_30_minutes'' is always true\.$#'
+			identifier: match.alwaysTrue
+			count: 1
+			path: app/Domain/Notifications/Services/ResolveEmailDeliveryPreference.php
+
+		-
+			message: '#^Match arm comparison between ''every_30_minutes'' and ''instantly'' is always false\.$#'
+			identifier: match.alwaysFalse
+			count: 1
+			path: app/Domain/Notifications/Services/ResolveEmailDeliveryPreference.php
+
+		-
+			message: '#^Match arm comparison between ''every_30_minutes'' and ''once_per_day'' is always false\.$#'
+			identifier: match.alwaysFalse
+			count: 1
+			path: app/Domain/Notifications/Services/ResolveEmailDeliveryPreference.php
+
+		-
+			message: '#^Negated boolean expression is always false\.$#'
+			identifier: booleanNot.alwaysFalse
+			count: 1
+			path: app/Domain/Notifications/Services/ResolveEmailDeliveryPreference.php
+
+		-
+			message: '#^Offset ''client_email…''\|''email_notifications…'' on array\{\}\|string on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Domain/Notifications/Services/ResolveEmailDeliveryPreference.php
+
+		-
+			message: '#^Offset ''client_email…''\|''email_notification…'' on array\{\}\|string on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Domain/Notifications/Services/ResolveEmailDeliveryPreference.php
+
+		-
+			message: '#^Offset ''email_notification…'' on array\{\}\|string on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Domain/Notifications/Services/ResolveEmailDeliveryPreference.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between ''every_30_minutes'' and ''once_per_day'' will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 1
+			path: app/Domain/Notifications/Services/ResolveEmailDeliveryPreference.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>visibility" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Domain/Projects/Actions/CreateProject.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:visibleTo\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Domain/Search/Actions/SearchWorkspace.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>body" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Domain/Search/Actions/SearchWorkspace.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Webhooks/DispatchWebhooks.php
+
+		-
+			message: '#^Method App\\Domain\\Webhooks\\DispatchWebhooks\:\:test\(\) should return App\\Models\\WebhookDelivery but returns Illuminate\\Database\\Eloquent\\Model\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Domain/Webhooks/DispatchWebhooks.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$version_number\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Domain/Webhooks/WebhookPayload.php
+
+		-
+			message: '#^Cannot access property \$value on string\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: app/Domain/Webhooks/WebhookPayload.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Domain/Webhooks/WebhookPayload.php
+
+		-
+			message: '#^Offset ''previous_status'' on array\{\}\|string in isset\(\) does not exist\.$#'
+			identifier: isset.offset
+			count: 1
+			path: app/Domain/Webhooks/WebhookPayload.php
+
+		-
+			message: '#^Parameter \#1 \$canvas of method App\\Domain\\Webhooks\\WebhookPayload\:\:canvas\(\) expects App\\Models\\Canvas, Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Domain/Webhooks/WebhookPayload.php
+
+		-
+			message: '#^Using nullsafe method call on non\-nullable type string\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Domain/Webhooks/WebhookPayload.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 2
+			path: app/Domain/Webhooks/WebhookPayload.php
+
+		-
+			message: '#^Cannot access property \$value on string\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: app/Events/ReviewFinished.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Events/ReviewFinished.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Events/ReviewReopened.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Http/Controllers/ActivityController.php
+
+		-
+			message: '#^If condition is always false\.$#'
+			identifier: if.alwaysFalse
+			count: 1
+			path: app/Http/Controllers/ActivityController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\ActivityController\:\:safeProperties\(\) should return array\<string, mixed\> but returns array\<int, string\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Http/Controllers/ActivityController.php
+
+		-
+			message: '#^Offset ''canvas_public_id'' on string\|null on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 2
+			path: app/Http/Controllers/ActivityController.php
+
+		-
+			message: '#^Offset ''thread_public_id'' on string\|null on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Http/Controllers/ActivityController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Activity\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/ActivityController.php
+
+		-
+			message: '#^Parameter \#1 \$keys of method Illuminate\\Support\\Collection\<int,string\>\:\:only\(\) expects array\<0\>\|Illuminate\\Support\\Enumerable\<\(int\|string\), 0\>\|string\|null, array\{''previous_status'', ''status'', ''previous_priority'', ''priority'', ''project_name'', ''previous_visibility'', ''visibility'', ''outcome'', \.\.\.\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/ActivityController.php
+
+		-
+			message: '#^Strict comparison using \!\=\= between null and null will always evaluate to false\.$#'
+			identifier: notIdentical.alwaysFalse
+			count: 2
+			path: app/Http/Controllers/ActivityController.php
+
+		-
+			message: '#^Ternary operator condition is always false\.$#'
+			identifier: ternary.alwaysFalse
+			count: 1
+			path: app/Http/Controllers/ActivityController.php
+
+		-
+			message: '#^Using nullsafe method call on non\-nullable type string\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Http/Controllers/ActivityController.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: app/Http/Controllers/Api/ProjectCanvasesController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Canvas\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/Api/ProjectCanvasesController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Canvas\:\:\$unresolved_count\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Api/V1/AgentController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Api/V1/AgentController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$thread\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Api/V1/AgentController.php
+
+		-
+			message: '#^Parameter \#1 \$asset of method App\\Domain\\Comments\\Services\\AttachmentResponse\:\:screenshot\(\) expects App\\Models\\Asset\|null, Illuminate\\Database\\Eloquent\\Model\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Api/V1/AgentController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Canvas\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/Api/V1/AgentController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$display_name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$email\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$error_code\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$finished_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$public_id\.$#'
+			identifier: property.notFound
+			count: 3
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$safe_message\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$started_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$status\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$target_url\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$thread\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$type\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 3
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Parameter \#1 \$asset of method App\\Domain\\Comments\\Services\\AttachmentResponse\:\:screenshot\(\) expects App\\Models\\Asset\|null, Illuminate\\Database\\Eloquent\\Model\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\CanvasView\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,Illuminate\\Database\\Eloquent\\Model\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Parameter \$latestRenderJob of method App\\Domain\\Canvases\\Actions\\BuildReviewSurfaceState\:\:handle\(\) expects App\\Models\\RenderJob\|null, Illuminate\\Database\\Eloquent\\Model\|null given\.$#'
+			identifier: argument.type
+			count: 3
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>email" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>public_id" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasReminderController.php
+
+		-
+			message: '#^Cannot call method toIso8601String\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 3
+			path: app/Http/Controllers/Canvases/CanvasReminderController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,Illuminate\\Database\\Eloquent\\Model\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasReminderController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,Illuminate\\Database\\Eloquent\\Model\>\:\:map\(\) expects callable\(Illuminate\\Database\\Eloquent\\Model, int\)\: array\{id\: string, canvas_id\: string, email\: string, send_at\: mixed, status\: ''cancelled''\|''pending''\|''sent'', sent_at\: mixed, cancelled_at\: mixed, created_by\: mixed, created_at\: string\}, Closure\(App\\Models\\CanvasReminder\)\: array\{id\: string, canvas_id\: string, email\: string, send_at\: mixed, status\: ''cancelled''\|''pending''\|''sent'', sent_at\: mixed, cancelled_at\: mixed, created_by\: mixed, created_at\: string\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasReminderController.php
+
+		-
+			message: '#^Parameter \#1 \$reminder of job class App\\Jobs\\SendCanvasReminderJob constructor expects App\\Models\\CanvasReminder in App\\Jobs\\SendCanvasReminderJob\:\:dispatch\(\), Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasReminderController.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>notification_preference" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Http/Controllers/Canvases/CanvasSettingsDetailsController.php
+
+		-
+			message: '#^Parameter \#1 \$asset of method App\\Domain\\Comments\\Services\\AttachmentResponse\:\:screenshot\(\) expects App\\Models\\Asset\|null, Illuminate\\Database\\Eloquent\\Model\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Canvases/GuestAccessController.php
+
+		-
+			message: '#^Parameter \$latestRenderJob of method App\\Domain\\Canvases\\Actions\\BuildReviewSurfaceState\:\:handle\(\) expects App\\Models\\RenderJob\|null, Illuminate\\Database\\Eloquent\\Model\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Canvases/GuestAccessController.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>display_name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Http/Controllers/Canvases/GuestAccessController.php
+
+		-
+			message: '#^Cannot call method toIso8601String\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: app/Http/Controllers/Canvases/LinkScanController.php
+
+		-
+			message: '#^Parameter \#2 \$canvas of method App\\Http\\Controllers\\Canvases\\LinkScanController\:\:state\(\) expects App\\Models\\Canvas, Illuminate\\Database\\Eloquent\\Model\|null given\.$#'
+			identifier: argument.type
+			count: 2
+			path: app/Http/Controllers/Canvases/LinkScanController.php
+
+		-
+			message: '#^Parameter \$canvas of method App\\Domain\\Comments\\Actions\\CreateCommentThread\:\:handle\(\) expects App\\Models\\Canvas, Illuminate\\Database\\Eloquent\\Model\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Canvases/LinkScanController.php
+
+		-
+			message: '#^Call to function is_array\(\) with array\<int, string\> will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: app/Http/Controllers/Canvases/ResourceProxyController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Canvas\:\:\$in_progress_threads_count\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/DashboardController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Canvas\:\:\$in_review_threads_count\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/DashboardController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Canvas\:\:\$open_threads_count\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/DashboardController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Canvas\:\:\$resolved_threads_count\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/DashboardController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$public_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/DashboardController.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 5
+			path: app/Http/Controllers/DashboardController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Canvas\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 2
+			path: app/Http/Controllers/DashboardController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Project\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/DashboardController.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 3
+			path: app/Http/Controllers/Projects/ProjectController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Canvas\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/Projects/ProjectController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,Illuminate\\Database\\Eloquent\\Model\>\:\:map\(\) expects callable\(Illuminate\\Database\\Eloquent\\Model, int\)\: array\{id\: string, name\: string, canvasCount\: int\<0, max\>\}, Closure\(App\\Models\\Project\)\: array\{id\: string, name\: string, canvasCount\: int\<0, max\>\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Projects/ProjectController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Support\\Collection\<int,Illuminate\\Database\\Eloquent\\Model\>\:\:filter\(\) expects \(callable\(Illuminate\\Database\\Eloquent\\Model, int\)\: bool\)\|null, Closure\(App\\Models\\Project\)\: bool given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Projects/ProjectController.php
+
+		-
+			message: '#^Offset ''asset_downloads…'' on array\{\}\|string on left side of \?\? does not exist\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Http/Controllers/Settings/AccountController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,Illuminate\\Database\\Eloquent\\Model\>\:\:map\(\) expects callable\(Illuminate\\Database\\Eloquent\\Model, int\)\: array\<string, mixed\>, Closure\(App\\Models\\Webhook\)\: array\<string, mixed\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Settings/IntegrationsController.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Http/Controllers/Settings/WebhookController.php
+
+		-
+			message: '#^Parameter \#1 \$array \(array\{\}\|string\) to function array_values is empty, call has no effect\.$#'
+			identifier: arrayValues.empty
+			count: 1
+			path: app/Http/Controllers/Settings/WebhookController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,Illuminate\\Database\\Eloquent\\Model\>\:\:map\(\) expects callable\(Illuminate\\Database\\Eloquent\\Model, int\)\: array\<string, mixed\>, Closure\(App\\Models\\WebhookDelivery\)\: array\<string, mixed\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Settings/WebhookController.php
+
+		-
+			message: '#^Parameter \#1 \$webhook of static method App\\Http\\Controllers\\Settings\\WebhookController\:\:payload\(\) expects App\\Models\\Webhook, Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Settings/WebhookController.php
+
+		-
+			message: '#^Parameter \#1 \$workspace of method App\\Models\\User\:\:canManageWorkspace\(\) expects App\\Models\\Workspace, Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Settings/WebhookController.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Http/Controllers/Settings/WorkspaceSettingsController.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>plan_code" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Http/Controllers/Settings/WorkspaceSettingsController.php
+
+		-
+			message: '#^Cannot call method toISOString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Http/Middleware/HandleInertiaRequests.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Project\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Middleware/HandleInertiaRequests.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 3
+			path: app/Jobs/ScanCanvasLinks.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$normalized_url\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Jobs/ScanCanvasLinks.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Model\:\:serverMayFetch\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Jobs/ScanCanvasLinks.php
+
+		-
+			message: '#^Parameter \#1 \$canvas of method App\\Jobs\\ScanCanvasLinks\:\:notifyOwner\(\) expects App\\Models\\Canvas, Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Jobs/ScanCanvasLinks.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$archived_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Jobs/SendCanvasReminderJob.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$feedback_deadline_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Jobs/SendCanvasReminderJob.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$public_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Jobs/SendCanvasReminderJob.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$status\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Jobs/SendCanvasReminderJob.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Model\:\:can\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Jobs/SendCanvasReminderJob.php
+
+		-
+			message: '#^Parameter \#1 \$canvas of method App\\Domain\\Canvases\\Services\\ClientEmailPreferences\:\:blockReason\(\) expects App\\Models\\Canvas, Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Jobs/SendCanvasReminderJob.php
+
+		-
+			message: '#^Parameter \#1 \$canvas of method App\\Domain\\Canvases\\Services\\ClientEmailPreferences\:\:unsubscribeUrl\(\) expects App\\Models\\Canvas, Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Jobs/SendCanvasReminderJob.php
+
+		-
+			message: '#^Parameter \#1 \$canvas of method App\\Domain\\Canvases\\Services\\GuestReminderLink\:\:forEmail\(\) expects App\\Models\\Canvas, Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Jobs/SendCanvasReminderJob.php
+
+		-
+			message: '#^Parameter \#1 \$user of method App\\Domain\\Notifications\\Services\\ResolveEmailDeliveryPreference\:\:mode\(\) expects App\\Models\\User, Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Jobs/SendCanvasReminderJob.php
+
+		-
+			message: '#^Parameter \#3 \$sender of method App\\Domain\\Canvases\\Services\\GuestReminderLink\:\:forEmail\(\) expects App\\Models\\User, Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Jobs/SendCanvasReminderJob.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$attempts\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Jobs/SendWebhook.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Jobs/SendWebhook.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Jobs/SendWebhook.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$public_id\.$#'
+			identifier: property.notFound
+			count: 3
+			path: app/Jobs/SendWebhook.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$title\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Mail/CanvasFeedbackReminderMail.php
+
+		-
+			message: '#^Method App\\Models\\Activity\:\:actor\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\Activity\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\Activity\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Activity.php
+
+		-
+			message: '#^Method App\\Models\\Activity\:\:guestActor\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\GuestIdentity, App\\Models\\Activity\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\GuestIdentity, \$this\(App\\Models\\Activity\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Activity.php
+
+		-
+			message: '#^Method App\\Models\\Activity\:\:workspace\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, App\\Models\\Activity\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, \$this\(App\\Models\\Activity\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Activity.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$status\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Models/Canvas.php
+
+		-
+			message: '#^Method App\\Models\\Canvas\:\:commentThreads\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentThread, App\\Models\\Canvas\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentThread, \$this\(App\\Models\\Canvas\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Canvas.php
+
+		-
+			message: '#^Method App\\Models\\Canvas\:\:creator\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\Canvas\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\Canvas\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Canvas.php
+
+		-
+			message: '#^Method App\\Models\\Canvas\:\:guestIdentities\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\GuestIdentity, App\\Models\\Canvas\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\GuestIdentity, \$this\(App\\Models\\Canvas\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Canvas.php
+
+		-
+			message: '#^Method App\\Models\\Canvas\:\:invitations\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CanvasInvitation, App\\Models\\Canvas\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CanvasInvitation, \$this\(App\\Models\\Canvas\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Canvas.php
+
+		-
+			message: '#^Method App\\Models\\Canvas\:\:project\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Project, App\\Models\\Canvas\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Project, \$this\(App\\Models\\Canvas\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Canvas.php
+
+		-
+			message: '#^Method App\\Models\\Canvas\:\:reviewDecisions\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CanvasReviewDecision, App\\Models\\Canvas\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CanvasReviewDecision, \$this\(App\\Models\\Canvas\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Canvas.php
+
+		-
+			message: '#^Method App\\Models\\Canvas\:\:thumbnailAsset\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Asset, App\\Models\\Canvas\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Asset, \$this\(App\\Models\\Canvas\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Canvas.php
+
+		-
+			message: '#^Method App\\Models\\Canvas\:\:versions\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CanvasVersion, App\\Models\\Canvas\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CanvasVersion, \$this\(App\\Models\\Canvas\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Canvas.php
+
+		-
+			message: '#^Method App\\Models\\Canvas\:\:workspace\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, App\\Models\\Canvas\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, \$this\(App\\Models\\Canvas\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Canvas.php
+
+		-
+			message: '#^Property App\\Models\\Canvas\:\:\$settings \(string\|null\) does not accept array\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: app/Models/Canvas.php
+
+		-
+			message: '#^Method App\\Models\\CanvasInvitation\:\:canvas\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Canvas, App\\Models\\CanvasInvitation\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Canvas, \$this\(App\\Models\\CanvasInvitation\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasInvitation.php
+
+		-
+			message: '#^Method App\\Models\\CanvasInvitation\:\:inviter\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\CanvasInvitation\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\CanvasInvitation\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasInvitation.php
+
+		-
+			message: '#^Method App\\Models\\CanvasShareLink\:\:canvas\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Canvas, App\\Models\\CanvasShareLink\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Canvas, \$this\(App\\Models\\CanvasShareLink\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasShareLink.php
+
+		-
+			message: '#^Method App\\Models\\CanvasShareLink\:\:creator\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\CanvasShareLink\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\CanvasShareLink\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasShareLink.php
+
+		-
+			message: '#^Method App\\Models\\CanvasUserNotification\:\:canvas\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Canvas, App\\Models\\CanvasUserNotification\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Canvas, \$this\(App\\Models\\CanvasUserNotification\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasUserNotification.php
+
+		-
+			message: '#^Method App\\Models\\CanvasUserNotification\:\:user\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\CanvasUserNotification\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\CanvasUserNotification\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasUserNotification.php
+
+		-
+			message: '#^Method App\\Models\\CanvasVersion\:\:canvas\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Canvas, App\\Models\\CanvasVersion\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Canvas, \$this\(App\\Models\\CanvasVersion\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasVersion.php
+
+		-
+			message: '#^Method App\\Models\\CanvasVersion\:\:commentThreads\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentThread, App\\Models\\CanvasVersion\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentThread, \$this\(App\\Models\\CanvasVersion\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasVersion.php
+
+		-
+			message: '#^Method App\\Models\\CanvasVersion\:\:creator\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\CanvasVersion\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\CanvasVersion\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasVersion.php
+
+		-
+			message: '#^Method App\\Models\\CanvasVersion\:\:images\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CanvasImage, App\\Models\\CanvasVersion\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CanvasImage, \$this\(App\\Models\\CanvasVersion\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasVersion.php
+
+		-
+			message: '#^Method App\\Models\\CanvasVersion\:\:project\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Project, App\\Models\\CanvasVersion\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Project, \$this\(App\\Models\\CanvasVersion\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasVersion.php
+
+		-
+			message: '#^Method App\\Models\\CanvasVersion\:\:reviewDecisions\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CanvasReviewDecision, App\\Models\\CanvasVersion\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CanvasReviewDecision, \$this\(App\\Models\\CanvasVersion\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasVersion.php
+
+		-
+			message: '#^Method App\\Models\\CanvasVersion\:\:workspace\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, App\\Models\\CanvasVersion\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, \$this\(App\\Models\\CanvasVersion\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CanvasVersion.php
+
+		-
+			message: '#^Method App\\Models\\Comment\:\:attachments\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentAttachment, App\\Models\\Comment\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentAttachment, \$this\(App\\Models\\Comment\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Comment.php
+
+		-
+			message: '#^Method App\\Models\\Comment\:\:author\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\Comment\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\Comment\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Comment.php
+
+		-
+			message: '#^Method App\\Models\\Comment\:\:guestIdentity\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\GuestIdentity, App\\Models\\Comment\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\GuestIdentity, \$this\(App\\Models\\Comment\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Comment.php
+
+		-
+			message: '#^Method App\\Models\\Comment\:\:thread\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\CommentThread, App\\Models\\Comment\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\CommentThread, \$this\(App\\Models\\Comment\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Comment.php
+
+		-
+			message: '#^Method App\\Models\\Comment\:\:workspace\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, App\\Models\\Comment\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, \$this\(App\\Models\\Comment\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Comment.php
+
+		-
+			message: '#^Property App\\Models\\Comment\:\:\$metadata \(string\|null\) does not accept array\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: app/Models/Comment.php
+
+		-
+			message: '#^Method App\\Models\\CommentMention\:\:comment\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Comment, App\\Models\\CommentMention\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Comment, \$this\(App\\Models\\CommentMention\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentMention.php
+
+		-
+			message: '#^Method App\\Models\\CommentMention\:\:creator\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\CommentMention\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\CommentMention\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentMention.php
+
+		-
+			message: '#^Method App\\Models\\CommentMention\:\:mentionedUser\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\CommentMention\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\CommentMention\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentMention.php
+
+		-
+			message: '#^Method App\\Models\\CommentMention\:\:workspace\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, App\\Models\\CommentMention\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, \$this\(App\\Models\\CommentMention\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentMention.php
+
+		-
+			message: '#^Method App\\Models\\CommentThread\:\:assignee\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\CommentThread\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\CommentThread\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentThread.php
+
+		-
+			message: '#^Method App\\Models\\CommentThread\:\:canvas\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Canvas, App\\Models\\CommentThread\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Canvas, \$this\(App\\Models\\CommentThread\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentThread.php
+
+		-
+			message: '#^Method App\\Models\\CommentThread\:\:canvasVersion\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\CanvasVersion, App\\Models\\CommentThread\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\CanvasVersion, \$this\(App\\Models\\CommentThread\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentThread.php
+
+		-
+			message: '#^Method App\\Models\\CommentThread\:\:comments\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Comment, App\\Models\\CommentThread\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Comment, \$this\(App\\Models\\CommentThread\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentThread.php
+
+		-
+			message: '#^Method App\\Models\\CommentThread\:\:creator\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\CommentThread\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\CommentThread\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentThread.php
+
+		-
+			message: '#^Method App\\Models\\CommentThread\:\:firstComment\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasOne\<App\\Models\\Comment, App\\Models\\CommentThread\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasOne\<App\\Models\\Comment, \$this\(App\\Models\\CommentThread\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentThread.php
+
+		-
+			message: '#^Method App\\Models\\CommentThread\:\:guestIdentity\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\GuestIdentity, App\\Models\\CommentThread\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\GuestIdentity, \$this\(App\\Models\\CommentThread\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentThread.php
+
+		-
+			message: '#^Method App\\Models\\CommentThread\:\:project\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Project, App\\Models\\CommentThread\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Project, \$this\(App\\Models\\CommentThread\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentThread.php
+
+		-
+			message: '#^Method App\\Models\\CommentThread\:\:workspace\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, App\\Models\\CommentThread\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, \$this\(App\\Models\\CommentThread\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/CommentThread.php
+
+		-
+			message: '#^Property App\\Models\\CommentThread\:\:\$anchor \(string\) does not accept array\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: app/Models/CommentThread.php
+
+		-
+			message: '#^Method App\\Models\\ProductAnalyticsEvent\:\:workspace\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, App\\Models\\ProductAnalyticsEvent\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, \$this\(App\\Models\\ProductAnalyticsEvent\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/ProductAnalyticsEvent.php
+
+		-
+			message: '#^Method App\\Models\\Project\:\:canvases\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Canvas, App\\Models\\Project\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Canvas, \$this\(App\\Models\\Project\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Project.php
+
+		-
+			message: '#^Method App\\Models\\Project\:\:commentThreads\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentThread, App\\Models\\Project\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentThread, \$this\(App\\Models\\Project\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Project.php
+
+		-
+			message: '#^Method App\\Models\\Project\:\:creator\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\Project\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\Project\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Project.php
+
+		-
+			message: '#^Method App\\Models\\Project\:\:members\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany\<App\\Models\\User, App\\Models\\Project, Illuminate\\Database\\Eloquent\\Relations\\Pivot, ''pivot''\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany\<App\\Models\\User, \$this\(App\\Models\\Project\), Illuminate\\Database\\Eloquent\\Relations\\Pivot, ''pivot''\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Project.php
+
+		-
+			message: '#^Method App\\Models\\Project\:\:workspace\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, App\\Models\\Project\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, \$this\(App\\Models\\Project\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Project.php
+
+		-
+			message: '#^Method App\\Models\\ProjectMember\:\:project\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Project, App\\Models\\ProjectMember\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Project, \$this\(App\\Models\\ProjectMember\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/ProjectMember.php
+
+		-
+			message: '#^Method App\\Models\\ProjectMember\:\:user\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\ProjectMember\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\ProjectMember\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/ProjectMember.php
+
+		-
+			message: '#^Method App\\Models\\RenderJob\:\:canvas\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Canvas, App\\Models\\RenderJob\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Canvas, \$this\(App\\Models\\RenderJob\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/RenderJob.php
+
+		-
+			message: '#^Method App\\Models\\RenderJob\:\:workspace\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, App\\Models\\RenderJob\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, \$this\(App\\Models\\RenderJob\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/RenderJob.php
+
+		-
+			message: '#^Property App\\Models\\RenderJob\:\:\$payload \(string\|null\) does not accept array\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: app/Models/RenderJob.php
+
+		-
+			message: '#^Method App\\Models\\UsageCounter\:\:workspace\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, App\\Models\\UsageCounter\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, \$this\(App\\Models\\UsageCounter\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/UsageCounter.php
+
+		-
+			message: '#^Method App\\Models\\User\:\:assignedCommentThreads\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentThread, App\\Models\\User\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentThread, \$this\(App\\Models\\User\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Method App\\Models\\User\:\:comments\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Comment, App\\Models\\User\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Comment, \$this\(App\\Models\\User\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Method App\\Models\\User\:\:createdCanvases\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Canvas, App\\Models\\User\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Canvas, \$this\(App\\Models\\User\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Method App\\Models\\User\:\:createdCommentThreads\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentThread, App\\Models\\User\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentThread, \$this\(App\\Models\\User\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Method App\\Models\\User\:\:createdProjects\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Project, App\\Models\\User\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Project, \$this\(App\\Models\\User\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Method App\\Models\\User\:\:ownedWorkspaces\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Workspace, App\\Models\\User\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Workspace, \$this\(App\\Models\\User\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Method App\\Models\\User\:\:workspaceMemberships\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\WorkspaceMember, App\\Models\\User\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\WorkspaceMember, \$this\(App\\Models\\User\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Method App\\Models\\Workspace\:\:activities\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Activity, App\\Models\\Workspace\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Activity, \$this\(App\\Models\\Workspace\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Workspace.php
+
+		-
+			message: '#^Method App\\Models\\Workspace\:\:canvases\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Canvas, App\\Models\\Workspace\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Canvas, \$this\(App\\Models\\Workspace\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Workspace.php
+
+		-
+			message: '#^Method App\\Models\\Workspace\:\:commentMentions\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentMention, App\\Models\\Workspace\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentMention, \$this\(App\\Models\\Workspace\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Workspace.php
+
+		-
+			message: '#^Method App\\Models\\Workspace\:\:commentThreads\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentThread, App\\Models\\Workspace\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\CommentThread, \$this\(App\\Models\\Workspace\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Workspace.php
+
+		-
+			message: '#^Method App\\Models\\Workspace\:\:comments\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Comment, App\\Models\\Workspace\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Comment, \$this\(App\\Models\\Workspace\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Workspace.php
+
+		-
+			message: '#^Method App\\Models\\Workspace\:\:invitations\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\WorkspaceInvitation, App\\Models\\Workspace\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\WorkspaceInvitation, \$this\(App\\Models\\Workspace\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Workspace.php
+
+		-
+			message: '#^Method App\\Models\\Workspace\:\:members\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\WorkspaceMember, App\\Models\\Workspace\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\WorkspaceMember, \$this\(App\\Models\\Workspace\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Workspace.php
+
+		-
+			message: '#^Method App\\Models\\Workspace\:\:owner\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\Workspace\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\Workspace\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Workspace.php
+
+		-
+			message: '#^Method App\\Models\\Workspace\:\:productAnalyticsEvents\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\ProductAnalyticsEvent, App\\Models\\Workspace\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\ProductAnalyticsEvent, \$this\(App\\Models\\Workspace\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Workspace.php
+
+		-
+			message: '#^Method App\\Models\\Workspace\:\:projects\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Project, App\\Models\\Workspace\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\Project, \$this\(App\\Models\\Workspace\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Workspace.php
+
+		-
+			message: '#^Method App\\Models\\Workspace\:\:renderJobs\(\) should return Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\RenderJob, App\\Models\\Workspace\> but returns Illuminate\\Database\\Eloquent\\Relations\\HasMany\<App\\Models\\RenderJob, \$this\(App\\Models\\Workspace\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/Workspace.php
+
+		-
+			message: '#^Property App\\Models\\Workspace\:\:\$settings \(string\|null\) does not accept array\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: app/Models/Workspace.php
+
+		-
+			message: '#^Cannot call method isFuture\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Models/WorkspaceInvitation.php
+
+		-
+			message: '#^Method App\\Models\\WorkspaceInvitation\:\:inviter\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\WorkspaceInvitation\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\WorkspaceInvitation\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/WorkspaceInvitation.php
+
+		-
+			message: '#^Method App\\Models\\WorkspaceInvitation\:\:workspace\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, App\\Models\\WorkspaceInvitation\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, \$this\(App\\Models\\WorkspaceInvitation\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/WorkspaceInvitation.php
+
+		-
+			message: '#^Method App\\Models\\WorkspaceMember\:\:user\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, App\\Models\\WorkspaceMember\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\User, \$this\(App\\Models\\WorkspaceMember\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/WorkspaceMember.php
+
+		-
+			message: '#^Method App\\Models\\WorkspaceMember\:\:workspace\(\) should return Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, App\\Models\\WorkspaceMember\> but returns Illuminate\\Database\\Eloquent\\Relations\\BelongsTo\<App\\Models\\Workspace, \$this\(App\\Models\\WorkspaceMember\)\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Models/WorkspaceMember.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$feedback_deadline_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Notifications/CanvasDeadlineReminderNotification.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$project\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Notifications/CanvasDeadlineReminderNotification.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$public_id\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Notifications/CanvasDeadlineReminderNotification.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$workspace\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Notifications/CanvasDeadlineReminderNotification.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$project\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Notifications/CanvasReviewDecisionNotification.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$public_id\.$#'
+			identifier: property.notFound
+			count: 3
+			path: app/Notifications/CanvasReviewDecisionNotification.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$workspace\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Notifications/CanvasReviewDecisionNotification.php
+
+		-
+			message: '#^Cannot access property \$value on string\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: app/Notifications/CanvasReviewDecisionNotification.php
+
+		-
+			message: '#^Parameter \#1 \$outcome of method App\\Notifications\\CanvasReviewDecisionNotification\:\:eventType\(\) expects App\\Domain\\Canvases\\Enums\\ReviewDecisionOutcome, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Notifications/CanvasReviewDecisionNotification.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between string and App\\Domain\\Canvases\\Enums\\ReviewDecisionOutcome\:\:Approved will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 2
+			path: app/Notifications/CanvasReviewDecisionNotification.php
+
+		-
+			message: '#^Ternary operator condition is always false\.$#'
+			identifier: ternary.alwaysFalse
+			count: 2
+			path: app/Notifications/CanvasReviewDecisionNotification.php

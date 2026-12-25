@@ -73,7 +73,7 @@ class Comment extends Model
         return $this->belongsTo(GuestIdentity::class);
     }
 
-    /** @return HasMany<CommentMention, Comment> */
+    /** @return HasMany<CommentAttachment, Comment> */
     public function attachments(): HasMany
     {
         return $this->hasMany(CommentAttachment::class);

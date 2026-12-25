@@ -8,6 +8,7 @@ use App\Models\Canvas;
 use App\Models\Comment;
 use App\Models\CommentThread;
 use App\Models\Project;
+use App\Models\User;
 use App\Models\Workspace;
 use App\Policies\CanvasPolicy;
 use App\Policies\CommentPolicy;
@@ -63,7 +64,7 @@ class AppServiceProvider extends ServiceProvider
         RateLimiter::for('member-comments', fn (Request $request) => Limit::perMinute(60)->by('member-comments:'.$request->user()?->getAuthIdentifier()));
         RateLimiter::for('search', fn (Request $request) => Limit::perMinute(60)->by('search:'.$request->user()?->getAuthIdentifier()));
 
-        if ($this->app->environment('local') && env('CANVASCUE_RUN_REALTIME_E2E') === '1') {
+        if ($this->app->environment('local') && config('canvascue.testing.run_realtime_e2e')) {
             Vite::useHotFile(storage_path('framework/realtime-e2e.hot'));
         }
 
@@ -72,5 +73,15 @@ class AppServiceProvider extends ServiceProvider
         Gate::policy(CommentThread::class, CommentThreadPolicy::class);
         Gate::policy(Project::class, ProjectPolicy::class);
         Gate::policy(Workspace::class, WorkspacePolicy::class);
+
+        Gate::define('viewPulse', function (?User $user = null): bool {
+            $opsEmail = config('canvascue.ops.alert_email');
+
+            if (! $user || ! is_string($opsEmail) || trim($opsEmail) === '') {
+                return false;
+            }
+
+            return strcasecmp($user->email, trim($opsEmail)) === 0;
+        });
     }
 }

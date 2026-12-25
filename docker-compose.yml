@@ -45,6 +45,26 @@ services:
       - "${FORWARD_MAILPIT_PORT:-1025}:1025"
       - "${FORWARD_MAILPIT_DASHBOARD_PORT:-8025}:8025"
 
+  renderer:
+    profiles: ["renderer"]
+    build:
+      context: ./services/renderer
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    env_file:
+      - ./services/renderer/.env
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=512m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 1536m
+    cpus: "1.5"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
 volumes:
   canvascue_mysql_data:
   canvascue_redis_data:
